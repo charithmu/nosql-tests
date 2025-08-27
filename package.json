@@ -39,7 +39,7 @@
     "mongodb": "3.0.1",
     "neo4j-driver": "1.5.3",
     "orientjs": "2.2.7",
-    "pg-promise": "7.4.1",
+    "pg-promise": "11.5.5",
     "underscore": "1.8.3",
     "yargs": "^9.0.1"
   }
